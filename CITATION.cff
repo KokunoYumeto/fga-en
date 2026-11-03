@@ -1,12 +1,11 @@
 cff-version: 1.2.0
 title: Foundations of Algebraic Geometry (FGA) — Maintained English Edition
-message: Please cite the language-specific Zenodo record.
+message: Cite the original work and this edition with its version.
 authors: &id001
 - family-names: Grothendieck
   given-names: Alexandre
 version: 2026-08-30-r1
 date-released: '2026-08-30'
-doi: 10.5281/zenodo.22168016
 url: https://github.com/KokunoYumeto/fga-en
 references:
 - type: software
@@ -23,5 +22,4 @@ preferred-citation:
   authors: *id001
   version: 2026-08-30-r1
   date-released: '2026-08-30'
-  doi: 10.5281/zenodo.22168016
   url: https://github.com/KokunoYumeto/fga-en
