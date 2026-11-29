@@ -1,5 +1,7 @@
 # FGA in English: Grothendieck's *Fondements de la géométrie algébrique*
 
+**Read online:** FGA ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/fga/)). On the website each statement and numbered paragraph has its own address, the references are links and the text can be searched; the site is built from this repository.
+
 An English translation of Alexander Grothendieck's *Fondements de la géométrie algébrique* (FGA, *Foundations of
 Algebraic Geometry*): his eight exposés at the Séminaire Bourbaki of 1957–1962 (nos. 149, 182, 190, 195, 212, 221,
 232 and 236), with their errata and the comments of 1962. The exposés treat duality for coherent sheaves, formal
