@@ -36,7 +36,8 @@ All editions of EGA, FGA and SGA made in this project are listed in
 
 ## Contents
 
-- [Reader PDF, edition of 30 August 2026](https://github.com/KokunoYumeto/fga-en/releases/download/fga-en-2026-08-30-r1/fga-en-canon-errata-0001-0017.pdf):
+- [Reader PDF, edition of 2 December 2026](https://github.com/KokunoYumeto/fga-en/releases/download/fga-en-2026-12-02/fga-en-2026-12-02.pdf): the English checked against the French of the second reading (the 211 pages read again against the print), with an appendix of the 348 corrections of the print; its [LaTeX sources](https://github.com/KokunoYumeto/fga-en/releases/download/fga-en-2026-12-02/fga-en-sources-2026-12-02.zip) and the [records of the second reading](https://github.com/KokunoYumeto/fga-en/releases/download/fga-en-2026-12-02/fga-second-reading-records-2026-12-02.zip) ([release notes](https://github.com/KokunoYumeto/fga-en/releases/tag/fga-en-2026-12-02)). The sources in `sources/current` are the earlier ones.
+- [Earlier reader PDF, edition of 30 August 2026](https://github.com/KokunoYumeto/fga-en/releases/download/fga-en-2026-08-30-r1/fga-en-canon-errata-0001-0017.pdf):
   the eight exposés, each followed by its errata, and the comments of 1962.
 - [sources/current](sources/current/README.md): the LaTeX sources, one file per exposé (`149.tex` to `236.tex`), per
   errata list (`e149.tex` to `e236.tex`) and for the comments (`com.tex`). Compile `en/main.tex` with LuaLaTeX from the
